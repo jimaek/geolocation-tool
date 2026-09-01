@@ -6,7 +6,13 @@ Learn more about this tool and why it exists in our blog:
 
 [We have ipinfo at home or how to geolocate IPs in your CLI using latency](https://blog.globalping.io/we-have-ipinfo-at-home-or-how-to-geolocate-ips-in-your-cli-using-latency/)
 
-### Install
+### Web version
+
+A web version with higher accuracy is available here https://geolocate.globalping.dev/
+
+It uses more credits in total but I hardcoded an API key to allow everyone to use it without limits.
+
+### Install CLI
 ```
 git clone https://github.com/jimaek/geolocation-tool
 cd geolocation-tool
